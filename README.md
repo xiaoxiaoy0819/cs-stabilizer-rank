@@ -7,7 +7,7 @@ The two standalone papers give computer-assisted proofs that three copies of the
 | Paper | Version | Read | Download |
 | --- | --- | --- | --- |
 | Exact stabilizer ranks of three and four controlled-S magic states | 3 December 2026 · 17 pages | [PDF](papers/CS3-CS4-exact-ranks.pdf) | [Release](https://github.com/xiaoxiaoy0819/cs-stabilizer-rank/releases/tag/cs3-cs4-v1) |
-| The exact stabilizer rank of three controlled-S magic states | 1 December 2026 · 29 pages | [PDF](papers/CS3-exact-rank-2026-12-01.pdf) | [Release](https://github.com/xiaoxiaoy0819/cs-stabilizer-rank/releases/tag/cs3-2026-12-01) |
+| The exact stabilizer rank of three controlled-S magic states | Revised 4 December 2026 · 29 pages | [PDF](papers/CS3-exact-rank-2026-12-01.pdf) | [Release](https://github.com/xiaoxiaoy0819/cs-stabilizer-rank/releases/tag/cs3-2026-12-01) |
 | The exact stabilizer rank of four controlled-S magic states | Revision 2 · 29 pages | [PDF](papers/CS4-exact-rank-R2.pdf) | [Release](https://github.com/xiaoxiaoy0819/cs-stabilizer-rank/releases/tag/cs4-r2) |
 
 The combined paper is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
